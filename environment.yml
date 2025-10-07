@@ -1,0 +1,17 @@
+name: aha
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy>=1.23
+  - opencv
+  - click>=8.1
+  - rich>=13.7
+  - pydantic>=2.6
+  - requests>=2.31
+  - pytest
+  - pip:
+      - mediapipe>=0.10.14
+
